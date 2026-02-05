@@ -1,0 +1,8 @@
+streamlit
+transformers
+torch
+openai-whisper
+sentencepiece
+accelerate
+torchvision
+torchaudio
